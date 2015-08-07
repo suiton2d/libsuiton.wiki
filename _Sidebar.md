@@ -2,3 +2,4 @@
 * **[[Wiki Style Guide]]**
 * **Developer's Guide**
   * [[Design Overview]]
+  * [[Available Components]]
