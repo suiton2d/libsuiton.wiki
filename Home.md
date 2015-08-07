@@ -3,7 +3,7 @@ Suiton is an open source, cross-platform, 2D game engine. In the current market,
 
 Suiton is not targeted towards AAA developers, but instead is targeted toward hobbiest and “indie” developers who are on low budgets. Because Suiton is open source, it is entirely free to use and modify as seen fit by any person(s) within the bounds of the attached license.
 
-Suiton allows developers to code the logic for their game via the javascript language. Because of this, it opens up the possibility for both Suiton developers, as well as 3rd party developers to create scripts and sell/distribute them, creating an effective means of monetization.
+Suiton allows developers to code the logic for their game via the javascript language. Because of this, it opens up the possibility for developers to create scripts and sell/distribute them, creating an effective means of monetization.
 
 ### Definitions, Acronyms, and Abbreviations ###
 * **CBES**   Acronym for Component-Based Entity System
